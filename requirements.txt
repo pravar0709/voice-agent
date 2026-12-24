@@ -1,0 +1,7 @@
+openai
+mss
+pillow
+pyautogui
+sounddevice
+websockets>=14
+uiautomation; sys_platform == "win32"

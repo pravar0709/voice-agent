@@ -1,0 +1,4 @@
+.env
+.venv/
+results.csv
+__pycache__/
