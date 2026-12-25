@@ -6,7 +6,7 @@ A low-latency Windows/desktop computer-use AI agent that **continuously observes
 
 | Mode | Visual Click Latency | Non-Visual (`fast_path`) | Notes |
 |---|---:|---:|---|
-| **`--live` (Gemini Live WebSocket)** | **464–646 ms** | **0–22 ms** | Streams changed frames over persistent WS + tool calling (`gemini-3.1-flash-live-preview`) |
+| **`--live` (Gemini Live WebSocket)** | **464–646 ms** *(spot checks)* | **0–22 ms** | Opt-in persistent WS + tool calling (`gemini-3.1-flash-live-preview`) |
 | **Concurrent REST (`gemini-3.5-flash-lite`)** | **2,612 ms** median (p95: 5,569 ms) | **0 ms** | Streaming JSON lines, 0 ms pre-capture delay |
 | **Sequential (`--no-fast`)** | **3,499 ms** median (p95: 6,707 ms) | **1,980 ms** median | Traditional capture → infer → execute loop |
 
